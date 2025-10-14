@@ -1,5 +1,3 @@
-## 🧪 Como Executar Localmente
-
 Clone o repositório:
 
 ```bash
