@@ -61,6 +61,6 @@ Pequenos ajustes
 
 Mobile X Web
 - Mobile está com códigos mais atualizados e entidades mais condizentes com as regras negócios
-- Não está perfeito, mas atualmente está com a qualidade no [Sonarqube](https://sonarcloud.io/organizations/brunaabraguin/projects) melhor que web-front
+- Não está perfeito, mas atualmente está com a qualidade no [Sonarqube](https://sonarcloud.io/organizations/brunaabraguin/projects) melhor que [web-dev](https://sonarcloud.io/summary/overall?id=BrunaABraguin_bytebank-web-front&branch=main)
 
 <img width="1251" height="452" alt="image" src="https://github.com/user-attachments/assets/8ea3dc8b-49be-4367-8ad3-e6bf477f5bdb" />
