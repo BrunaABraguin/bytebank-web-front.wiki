@@ -58,3 +58,9 @@ Organização/níveis por feature
 Pequenos ajustes
 – Corrigir “contants” para “constants”
 – Garantir que Zustand (packages/store) exponha ViewModels/Selectors que não conheçam infra
+
+Mobile X Web
+- Mobile está com códigos mais atualizados e entidades mais condizentes com as regras negócios
+- Não está perfeito, mas atualmente está com a qualidade no [Sonarqube](https://sonarcloud.io/organizations/brunaabraguin/projects) melhor que web-front
+
+<img width="1251" height="452" alt="image" src="https://github.com/user-attachments/assets/8ea3dc8b-49be-4367-8ad3-e6bf477f5bdb" />
