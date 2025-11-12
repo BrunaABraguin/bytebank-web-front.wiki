@@ -12,6 +12,6 @@
 | Pagina | Link | Vercel |
 |---|---|---|
 | Login | [inicio](https://bytebank-bruna-braguin.vercel.app/) | [bytebank-shell](https://vercel.com/brunaabraguins-projects/bytebank-shell) |
-| Dashboard | [Dashboard](https://bytebank-bruna-braguin.vercel.app/dashboard) | [bytebank-shell](https://vercel.com/brunaabraguins-projects/bytebank-shell) |
+| Dashboard | [Dashboard](https://bytebank-bruna-braguin.vercel.app/dashboard) | [bytebank-dashboard](https://vercel.com/brunaabraguins-projects/bytebank-dashboard) |
 | Transações | [Transações](https://bytebank-bruna-braguin.vercel.app/transactions) | [bytebank-transactions](https://vercel.com/brunaabraguins-projects/bytebank-transactions) |
 | API | [API](https://bytebank-api.vercel.app/) | [bytebank-api](https://vercel.com/brunaabraguins-projects/bytebank-api) |
